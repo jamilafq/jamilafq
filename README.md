@@ -2,7 +2,7 @@
 
 <img src="https://github.com/jamilafq.png" width="180px" style="border-radius:50%;"/>
 
-# Olá, eu sou Jamila Fernandes 👋
+# Olá, eu sou Jamila Fernandes Queiroz 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=C770F0&center=true&vCenter=true&width=1000&lines=Biom%C3%A9dica;Analista+de+Laborat%C3%B3rio+S%C3%AAnior;Assessora+Cient%C3%ADfica+em+Diagn%C3%B3stico+Laboratorial;Mestre+em+Biotecnologia+e+Bioci%C3%AAncia;T%C3%A9cnica+em+Ci%C3%AAncia+de+Dados+(em+andamento)" />
 
